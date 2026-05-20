@@ -1,0 +1,410 @@
+@charset "UTF-8";
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    cursor: none; /* ביטול הסמן הרגיל כדי להשתמש במותאם */
+}
+
+:root {
+    --bg-cream: #f0d9af;     
+    --urban-blue: #0c2347;   
+    --brand-pink: #f4a2b1;   
+    --text-black: #1a1a1a;
+}
+
+body {
+    font-family: 'Rubik', sans-serif;
+    background-color: var(--bg-cream);
+    background-image: url('https://www.transparenttextures.com/patterns/natural-paper.png'); /* טקסטורת נייר עדינה */
+    color: var(--text-black);
+    direction: rtl;
+    overflow-x: hidden;
+}
+
+/* סמן עכבר מותאם */
+.cursor-dot {
+    width: 8px;
+    height: 8px;
+    background-color: var(--urban-blue);
+}
+.cursor-dot-outline {
+    width: 40px;
+    height: 40px;
+    border: 2px solid var(--brand-pink);
+}
+.cursor-dot, .cursor-dot-outline {
+    position: fixed;
+    top: 0;
+    left: 0;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    z-index: 9999;
+    pointer-events: none;
+}
+
+/* Nav */
+.minimal-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 50px;
+    position: relative;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    font-family: 'Syne', sans-serif;
+    color: var(--urban-blue);
+}
+
+.nav-right-group {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: var(--text-black);
+    font-weight: 700;
+    transition: color 0.3s;
+}
+.nav-link:hover { color: var(--brand-pink); }
+
+/* Marquee - פס רץ */
+.marquee {
+    width: 100vw;
+    background: var(--urban-blue);
+    color: var(--brand-pink);
+    padding: 20px 0;
+    overflow: hidden;
+    white-space: nowrap;
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 1.5rem;
+    border-top: 3px solid var(--text-black);
+    border-bottom: 3px solid var(--text-black);
+    margin: 60px 0;
+}
+
+.marquee-content {
+    display: inline-block;
+    animation: marquee 20s linear infinite;
+}
+
+@keyframes marquee {
+    from { transform: translateX(100%); }
+    to { transform: translateX(-100%); }
+}
+
+/* אנימציות כניסה */
+.reveal {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: 1s ease-out;
+}
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.fade-in {
+    animation: fadeIn 1.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Hero Section */
+.hero-title-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 60px 0;
+}
+
+.main-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 9.5vw;
+    line-height: 1.1;
+    color: var(--urban-blue);
+}
+
+.hero-image-wrapper {
+    margin: 80px 0;
+    width: 60%;
+    max-width: 650px;
+}
+
+.hero-img { width: 100%; height: auto; }
+
+/* קונטיינר מרכזי */
+.content-container { max-width: 800px; margin: 0 auto; padding: 40px; }
+
+.intro-text { font-size: 1.8rem; text-align: center; margin-bottom: 120px; }
+
+/* תיבת שאלות ועצות המקורית והוורודה שלך */
+.suggestions-box {
+    background: var(--brand-pink);
+    border: 3px solid var(--text-black);
+    padding: 50px;
+    box-shadow: 15px 15px 0px var(--urban-blue);
+    font-family: 'Rubik';
+}
+
+/* עיצוב רשימת הטיפוסים המתקפלת */
+.invaders-section {
+    margin-bottom: 120px;
+    width: 100%;
+}
+
+.invaders-title {
+    font-family: 'Rubik', sans-serif;
+    font-weight: 400; 
+    font-size: 3rem;
+    color: var(--urban-blue);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.invaders-subtitle {
+    font-family: 'Rubik', sans-serif;
+    font-weight: 400;
+    font-size: 1.2rem;
+    text-align: center;
+    margin-bottom: 60px;
+    color: var(--text-black);
+}
+
+.invaders-grid {
+    display: flex;
+    flex-direction: column; 
+    gap: 35px;
+    width: 100%;
+}
+
+.invader-card {
+    background: #ffffff;
+    border: 3px solid var(--text-black);
+    padding: 25px 35px;
+    box-shadow: 12px 12px 0px var(--urban-blue);
+    text-align: right;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.invader-card:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 16px 16px 0px var(--brand-pink);
+}
+
+.card-header-layout {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 20px;
+}
+
+.invader-icon { 
+    font-size: 2.5rem; 
+}
+
+.invader-card h3 {
+    font-family: 'Rubik', sans-serif;
+    font-weight: 400; 
+    font-size: 1.4rem;
+    color: var(--urban-blue);
+    flex-grow: 1;
+}
+
+.toggle-icon {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--urban-blue);
+}
+
+/* הסתרת התוכן הדינמי עד ללחיצה */
+.card-expand-content {
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: max-height 0.4s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.3s, margin-top 0.3s;
+    margin-top: 0;
+}
+
+.invader-card p {
+    font-family: 'Rubik', sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--text-black);
+    margin-bottom: 20px;
+}
+
+/* הצגת המלל והחזרת העיצוב כשהכרטיסייה במצב פתוח (open) */
+.invader-card.open .card-expand-content {
+    max-height: 300px; 
+    opacity: 1;
+    margin-top: 25px;
+}
+
+.danger-level {
+    font-family: 'Rubik', sans-serif;
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--urban-blue);
+    display: block;
+}
+
+/* עיצוב חלק: איך להימנע */
+.avoidance-section {
+    margin-bottom: 120px;
+    width: 100%;
+}
+
+.avoidance-title {
+    font-family: 'Rubik', sans-serif;
+    font-weight: 400;
+    font-size: 3rem;
+    color: var(--urban-blue);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.avoidance-subtitle {
+    font-family: 'Rubik', sans-serif;
+    font-weight: 400;
+    font-size: 1.2rem;
+    text-align: center;
+    margin-bottom: 60px;
+    color: var(--text-black);
+}
+
+.avoidance-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 100%;
+}
+
+.action-card {
+    background: #ffffff;
+    border: 3px solid var(--text-black);
+    padding: 30px 40px;
+    box-shadow: 12px 12px 0px var(--urban-blue);
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.action-card:hover {
+    transform: translate(-6px, -6px);
+    background-color: var(--brand-pink);
+    box-shadow: 18px 18px 0px #ffffff;
+}
+
+.action-num {
+    font-family: 'Syne', sans-serif; 
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--urban-blue);
+    opacity: 0.4;
+    line-height: 1;
+}
+
+.action-content {
+    flex-grow: 1;
+}
+
+.action-content h3 {
+    font-family: 'Rubik', sans-serif;
+    font-weight: 400;
+    font-size: 1.4rem;
+    color: var(--urban-blue);
+    margin-bottom: 12px;
+}
+
+.action-content p {
+    font-family: 'Rubik', sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--text-black);
+}
+
+/* עיצוב חלק 3 החדש: מחסן תירוצים במבנה ארון מגירות קשיח */
+.warehouse-section {
+    margin-bottom: 120px;
+    width: 100%;
+}
+
+.warehouse-title {
+    font-family: 'Rubik', sans-serif;
+    font-weight: 400;
+    font-size: 3rem;
+    color: var(--urban-blue);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.warehouse-subtitle {
+    font-family: 'Rubik', sans-serif;
+    font-weight: 400;
+    font-size: 1.2rem;
+    text-align: center;
+    margin-bottom: 60px;
+    color: var(--text-black);
+}
+
+/* הארון הגדול */
+.warehouse-box {
+    display: flex;
+    flex-direction: column;
+    border: 3px solid var(--text-black);
+    background: #ffffff;
+    box-shadow: 12px 12px 0px var(--urban-blue);
+}
+
+/* ה"מגירות" הפנימיות */
+.warehouse-row {
+    display: flex;
+    align-items: center;
+    padding: 25px 35px;
+    border-bottom: 3px solid var(--text-black);
+    gap: 30px;
+    transition: background-color 0.2s ease;
+}
+
+/* מניעת קו תחתון במגירה האחרונה */
+.warehouse-row:last-child {
+    border-bottom: none;
+}
+
+/* אפקט ריחוף עדין שמדגיש את השורה */
+.warehouse-row:hover {
+    background-color: rgba(244, 162, 177, 0.15); /* ורוד מותג מעודן ושקוף */
+}
+
+/* תגית סגנון התירוץ הכחולה */
+.excuse-tag {
+    background: var(--urban-blue);
+    color: var(--brand-pink);
+    font-family: 'Rubik', sans-serif;
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 6px 14px;
+    border: 2px solid var(--text-black);
+    white-space: nowrap;
+}
+
+/* משפט התירוץ עצמו */
+.excuse-text {
+    font-family: 'Rubik', sans-serif;
+    font-size: 1.1rem;
+    color: var(--text-black);
+    line-height: 1.4;
+}

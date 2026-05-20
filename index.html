@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MySpace | Personal Space 101</title>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@800&family=Rubik:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="cursor-dot-outline"></div>
+    <div class="cursor-dot"></div>
+
+    <header class="hero-section">
+        <nav class="minimal-nav">
+            <div class="logo">myspace.com</div>
+            <div class="nav-right-group">
+                <a href="#" class="nav-link">אודות</a>
+                <a href="#" class="nav-link">צור קשר</a>
+            </div>
+        </nav>
+
+        <div class="hero-title-container fade-in">
+            <h1 class="main-title">PERSONAL</h1>
+            <div class="hero-image-wrapper">
+                <img src="pic.jpg" alt="Urban Crowd" class="hero-img">
+            </div>
+            <h1 class="main-title">SPACE 101</h1>
+        </div>
+    </header>
+
+    <div class="marquee">
+        <div class="marquee-content">
+            KEEP YOUR DISTANCE • KEEP YOUR DISTANCE • KEEP YOUR DISTANCE • KEEP YOUR DISTANCE • KEEP YOUR DISTANCE • KEEP YOUR DISTANCE • KEEP YOUR DISTANCE • KEEP YOUR DISTANCE •
+        </div>
+    </div>
+
+    <main class="content-container">
+        <section class="intro-text reveal">
+            <p>זהו אתר לקהילת האנשים שצריכים מרחב אישי.</p>
+            <p>מסתובבים בינינו אנשים שלא שומרים על מרחב אישי וחודרים לספייס שלנו.</p>
+            <p class="highlight">בואו נילחם בהם ונשנה את זה.</p>
+        </section>
+
+        <section class="invaders-section reveal">
+            <h2 class="invaders-title">מגדיר הפולשים הלאומי</h2>
+            <p class="invaders-subtitle">מזהים אותם ברחוב? לחצו על הטיפוס כדי לחשוף את סימני האזהרה שלו:</p>
+            
+            <div class="invaders-grid">
+                <div class="invader-card" onclick="toggleCard(this)">
+                    <div class="card-header-layout">
+                        <div class="invader-icon">🗣️💨</div>
+                        <h3>הלוחש באוזן</h3>
+                        <span class="toggle-icon">+</span>
+                    </div>
+                    <div class="card-expand-content">
+                        <p>הוא לא סתם מדבר איתך, הוא רוצה שתחוו את המילים ביחד. הוא יתקרב עד למרחק של פחות מ-10 סנטימטרים מהפנים שלך, בדרך כלל כדי לספר לך משהו אקראי לחלוטין שלא דרש סודיות מלכתחילה.</p>
+                        <span class="danger-level">מדד סכנה: 🔴🔴🔴🔴⚪</span>
+                    </div>
+                </div>
+
+                <div class="invader-card" onclick="toggleCard(this)">
+                    <div class="card-header-layout">
+                        <div class="invader-icon">🛒🏃‍♂️</div>
+                        <h3>נושף העורף בתור</h3>
+                        <span class="toggle-icon">+</span>
+                    </div>
+                    <div class="card-expand-content">
+                        <p>נמצא בעיקר בסופר או בבנק. הוא בטוח שאם הוא ייצמד לגב שלך פיזית, התור יתקדם מהר יותר. כל צעד שאתה לוקח קדימה, הוא לוקח שניים. אתה ממש יכול להרגיש את הנשימה שלו על הצוואר שלך.</p>
+                        <span class="danger-level">מדד סכנה: 🔴🔴🔴🔴🔴</span>
+                    </div>
+                </div>
+
+                <div class="invader-card" onclick="toggleCard(this)">
+                    <div class="card-header-layout">
+                        <div class="invader-icon">🤝🫂</div>
+                        <h3>המחבק הכפוי</h3>
+                        <span class="toggle-icon">+</span>
+                    </div>
+                    <div class="card-expand-content">
+                        <p>אתם מכירים בערך חמש דקות, אבל בשבילו אתם אחים לנשק. השיחה איתו תמיד תכלול מגע מיותר: טפיחה על השכם, אחיזה במרפק, או הזמנה לחיבוק ארוך מדי שמשאיר אותך קפוא במקום.</p>
+                        <span class="danger-level">מדד סכנה: 🔴🔴🔴⚪⚪</span>
+                    </div>
+                </div>
+
+                <div class="invader-card" onclick="toggleCard(this)">
+                    <div class="card-header-layout">
+                        <div class="invader-icon">🚌🧍‍♂️</div>
+                        <h3>הנצמד באוטובוס הריק</h3>
+                        <span class="toggle-icon">+</span>
+                    </div>
+                    <div class="card-expand-content">
+                        <p>חוקי הטבע אומרים שאם האוטובוס או הרכבת ריקים, מתיישבים רחוק. לא הטיפוס הזה. מתוך 50 מושבים פנויים, הוא יבחר במכוון את המושב המקביל אלייך, וירעיש עם האוזניות שלו ממש ליד האוזן שלך.</p>
+                        <span class="danger-level">מדד סכנה: 🔴🔴🔴🔴⚪</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="avoidance-section reveal">
+            <h2 class="avoidance-title">פרוטוקול הגנה עצמית</h2>
+            <p class="avoidance-subtitle">טקטיקות מילוט ומניעה במרחב הציבורי. עמדו על המהלך כדי לנתח אותו:</p>
+            
+            <div class="avoidance-grid">
+                <div class="action-card">
+                    <div class="action-num">01</div>
+                    <div class="action-content">
+                        <h3>טקטיקת הצעד האסטרטגי</h3>
+                        <p>אם הפולש מתקרב, אל תסוגו לאחור (זה רק יגרום לו להתקדם איתכם). במקום זאת, קחו חצי צעד הצידה והטו את הגוף ב-45 מעלות. זה משנה את זווית הראייה ומייצר חסימה פסיכולוגית טבעית.</p>
+                    </div>
+                </div>
+
+                <div class="action-card">
+                    <div class="action-num">02</div>
+                    <div class="action-content">
+                        <h3>שימוש בחפצים כמחסום</h3>
+                        <p>התיק שלכם הוא לא רק בשביל המחשב, הוא חומת מגן. בתור לקופה, הציבו את התיק או השקיות תמיד מאחורי הגב שלכם – תנו להם לספוג את נושפי העורף במקומכם.</p>
+                    </div>
+                </div>
+
+                <div class="action-card">
+                    <div class="action-num">03</div>
+                    <div class="action-content">
+                        <h3>חוק האוזניות האלחוטיות</h3>
+                        <p>ענדו אוזניות גדולות (Over-ear) גם אם הן כבויות לחלוטין. זהו המחסום הפסיכולוגי הכי חזק שיש. אם מישהו מנסה לדבר איתכם מקרוב, הצביעו עליהן, תנהנו במבט מצטער ותמשיכו ללכת בקצב קבוע.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="warehouse-section reveal">
+            <h2 class="warehouse-title">מחסן תירוצים נשלפים</h2>
+            <p class="warehouse-subtitle">משפטים מהירים שיגרמו להם לקחת צעד אחורה בלי לייצר דרמות:</p>
+            
+            <div class="warehouse-box">
+                <div class="warehouse-row">
+                    <span class="excuse-tag">הגרסה הרפואית</span>
+                    <p class="excuse-text">"סליחה, אני בדיוק מבריאה ממשהו מדבק, עדיף שלא נתקרב."</p>
+                </div>
+                <div class="warehouse-row">
+                    <span class="excuse-tag">הגרסה הישירה</span>
+                    <p class="excuse-text">"סורי, חם לי בטירוף, אני פשוט חייבת שנייה קצת אוויר לעצמי."</p>
+                </div>
+                <div class="warehouse-row">
+                    <span class="excuse-tag">הגרסה האמנותית</span>
+                    <p class="excuse-text">"אני בודקת גבולות מרחביים בשביל תרגיל בצלאלי, תוכל לעמוד קצת שם?"</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="suggestions-box reveal">
+            <h3 class="box-title">יש לכם שאלה או עצה?</h3>
+            <p class="box-desc">שתפו אותנו בדרכים שלכם לשמור על המרחב האישי</p>
+            <form class="q-form">
+                <textarea placeholder="כתבו כאן..."></textarea>
+                <button type="submit" class="submit-btn">שליחה</button>
+            </form>
+        </section>
+    </main>
+
+    <script>
+        // פונקציית פתיחה וסגירה בלחיצה
+        function toggleCard(card) {
+            card.classList.toggle('open');
+            const toggleIcon = card.querySelector('.toggle-icon');
+            if (card.classList.contains('open')) {
+                toggleIcon.textContent = '×';
+            } else {
+                toggleIcon.textContent = '+';
+            }
+        }
+
+        // סמן עכבר מותאם
+        const cursorDot = document.querySelector(".cursor-dot");
+        const cursorOutline = document.querySelector(".cursor-dot-outline");
+
+        window.addEventListener("mousemove", (e) => {
+            const posX = e.clientX;
+            const posY = e.clientY;
+
+            cursorDot.style.left = `${posX}px`;
+            cursorDot.style.top = `${posY}px`;
+
+            cursorOutline.animate({
+                left: `${posX}px`,
+                top: `${posY}px`
+            }, { duration: 500, fill: "forwards" });
+        });
+
+        // אנימציית גלילה
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                }
+            });
+        });
+
+        document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+    </script>
+</body>
+</html>
